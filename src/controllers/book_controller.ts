@@ -9,6 +9,8 @@ class BookController {
     }
     // all -> recupere la liste des livres
     all(req: Request, res: Response) {
+        throw new Error('BROKEN');
+        
         this.book_service.getAll()
             .then((books) => {
                 res.send(books);

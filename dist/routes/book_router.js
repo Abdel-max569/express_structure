@@ -5,5 +5,5 @@ const myMiddleware = (req, res, next) => {
     next();
 };
 const bookRouter = Router();
-bookRouter.get("/", myMiddleware, myMiddleware, bookController.all.bind(bookController));
+bookRouter.get("/", myMiddleware, bookController.all.bind(bookController));
 export default bookRouter;

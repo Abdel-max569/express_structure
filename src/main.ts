@@ -1,5 +1,6 @@
 import express from 'express';
 import { bookRouter } from './routes/index.js';
+import errorMiddleware from './middlewares/erreur_middleware.js';
 
 
 const app = express();
@@ -8,6 +9,7 @@ const PORT = 3000;
 
 
 app.use('/books', bookRouter);
+app.use(errorMiddleware);
 
 
 app.listen(PORT, () => {
